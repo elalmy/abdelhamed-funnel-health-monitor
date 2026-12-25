@@ -1,4 +1,4 @@
-<a href="https://ahmed-abdelhamed.com/raqeeb-funnel/"><img src=".wordpress-org/banner-1544x500.png" alt="Raqeeb Funnel — Abdelhamed Funnel Health Monitor"></a>
+<a href="https://ahmed-abdelhamed.com/en/raqeeb-funnel/"><img src=".wordpress-org/banner-1544x500.png" alt="Raqeeb Funnel — Abdelhamed Funnel Health Monitor"></a>
 
 # Raqeeb Funnel — Abdelhamed Funnel Health Monitor
 
@@ -10,7 +10,7 @@
 
 Watches your WooCommerce checkout, lead forms, pixels and conversions from inside WordPress, and alerts you when one of them breaks.
 
-**[Product page](https://ahmed-abdelhamed.com/raqeeb-funnel/)** · **[All my products](https://ahmed-abdelhamed.com/products/)** · **[About the author](https://ahmed-abdelhamed.com/about/)**
+**[Product page](https://ahmed-abdelhamed.com/en/raqeeb-funnel/)** · **[All my products](https://ahmed-abdelhamed.com/en/products/)** · **[About the author](https://ahmed-abdelhamed.com/en/about/)**
 
 ## Why this plugin
 
@@ -76,9 +76,9 @@ Nothing is sent to the plugin author. Every integration (Telegram, WhatsApp, Sla
 
 ## Author
 
-Built by **[Ahmed Abdelhamed](https://ahmed-abdelhamed.com/about/)**, a media buyer and WordPress developer. This plugin is one of the [products and free tools](https://ahmed-abdelhamed.com/products/) I build from problems I meet in client work.
+Built by **[Ahmed Abdelhamed](https://ahmed-abdelhamed.com/en/about/)**, a media buyer and WordPress developer. This plugin is one of the [products and free tools](https://ahmed-abdelhamed.com/en/products/) I build from problems I meet in client work.
 
-Found a bug or have an idea? [Open an issue](https://github.com/elalmy/abdelhamed-funnel-health-monitor/issues). For guides and details, see the [Raqeeb Funnel page](https://ahmed-abdelhamed.com/raqeeb-funnel/).
+Found a bug or have an idea? [Open an issue](https://github.com/elalmy/abdelhamed-funnel-health-monitor/issues). For guides and details, see the [Raqeeb Funnel page](https://ahmed-abdelhamed.com/en/raqeeb-funnel/).
 
 ## License
 
